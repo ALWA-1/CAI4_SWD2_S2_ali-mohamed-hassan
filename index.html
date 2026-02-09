@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-sun fa-spin"></i> Weather Now
+            </div>
+            <button class="btn-units">
+                <i class="fa-solid fa-gear"></i> Units <i class="fa-solid fa-chevron-down"></i>
+            </button>
+        </header>
+
+        <section class="search-section">
+            <h1>How's the sky looking today?</h1>
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass" style="margin-left: 15px; color: #aaa;"></i>
+                <input type="text" placeholder="Search for a place...">
+                <button>Search</button>
+            </div>
+        </section>
+
+        <main class="dashboard-grid">
+            
+            <div class="main-content">
+                <div class="weather-card-large">
+                    <div class="location-info">
+                        <h2>Berlin, Germany</h2>
+                        <p>Tuesday, Aug 5, 2025</p>
+                    </div>
+                    <div class="temp-display">
+                        <i class="fa-solid fa-sun"></i>
+                        <span>20°</span>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <p>Feels Like</p>
+                        <h3>18°</h3>
+                    </div>
+                    <div class="stat-card">
+                        <p>Humidity</p>
+                        <h3>46%</h3>
+                    </div>
+                    <div class="stat-card">
+                        <p>Wind</p>
+                        <h3>14 km/h</h3>
+                    </div>
+                    <div class="stat-card">
+                        <p>Precipitation</p>
+                        <h3>0 mm</h3>
+                    </div>
+                </div>
+
+                <div class="daily-section">
+                    <h3>Daily forecast</h3>
+                    <div class="daily-cards">
+                        <div class="day-card">
+                            <span class="day-name">Tue</span>
+                            <i class="fa-solid fa-cloud-rain" style="color:#a4b0be;"></i>
+                            <div class="temps"><span>20°</span> <span>14°</span></div>
+                        </div>
+                        <div class="day-card">
+                            <span class="day-name">Wed</span>
+                            <i class="fa-solid fa-cloud" style="color:#dcdde1;"></i>
+                            <div class="temps"><span>21°</span> <span>15°</span></div>
+                        </div>
+                        <div class="day-card">
+                            <span class="day-name">Thu</span>
+                            <i class="fa-solid fa-sun" style="color:#fbc531;"></i>
+                            <div class="temps"><span>24°</span> <span>14°</span></div>
+                        </div>
+                        <div class="day-card">
+                            <span class="day-name">Fri</span>
+                            <i class="fa-solid fa-cloud-sun" style="color:#f5f6fa;"></i>
+                            <div class="temps"><span>25°</span> <span>13°</span></div>
+                        </div>
+                        <div class="day-card">
+                            <span class="day-name">Sat</span>
+                            <i class="fa-solid fa-bolt" style="color:#e1b12c;"></i>
+                            <div class="temps"><span>21°</span> <span>15°</span></div>
+                        </div>
+                        <div class="day-card">
+                            <span class="day-name">Sun</span>
+                            <i class="fa-solid fa-cloud" style="color:#dcdde1;"></i>
+                            <div class="temps"><span>25°</span> <span>16°</span></div>
+                        </div>
+                        <div class="day-card">
+                            <span class="day-name">Mon</span>
+                            <i class="fa-solid fa-wind" style="color:#7f8fa6;"></i>
+                            <div class="temps"><span>24°</span> <span>15°</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <span>Hourly forecast</span>
+                    <button class="btn-dropdown">Tuesday <i class="fa-solid fa-chevron-down"></i></button>
+                </div>
+
+                <div class="hourly-list">
+                    <div class="hourly-item">
+                        <div class="hourly-left">
+                            <i class="fa-solid fa-cloud"></i> <span>3 PM</span>
+                        </div>
+                        <span>20°</span>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hourly-left">
+                            <i class="fa-solid fa-cloud-sun"></i> <span>4 PM</span>
+                        </div>
+                        <span>20°</span>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hourly-left">
+                            <i class="fa-solid fa-sun" style="color:#fbc531;"></i> <span>5 PM</span>
+                        </div>
+                        <span>20°</span>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hourly-left">
+                            <i class="fa-solid fa-cloud"></i> <span>6 PM</span>
+                        </div>
+                        <span>19°</span>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hourly-left">
+                            <i class="fa-solid fa-cloud-rain"></i> <span>7 PM</span>
+                        </div>
+                        <span>18°</span>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hourly-left">
+                            <i class="fa-solid fa-wind"></i> <span>8 PM</span>
+                        </div>
+                        <span>18°</span>
+                    </div>
+                     <div class="hourly-item">
+                        <div class="hourly-left">
+                            <i class="fa-solid fa-cloud-moon"></i> <span>9 PM</span>
+                        </div>
+                        <span>17°</span>
+                    </div>
+                </div>
+            </aside>
+
+        </main>
+    </div>
+
+</body>
+</html>
